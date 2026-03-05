@@ -1,0 +1,18 @@
+# Environments
+.env
+.venv
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and Databases
+*.log
+messenger.log
+messenger.db
+
+# Credentials and sensitive files
+fb_cookies.json
+chat_history.json
